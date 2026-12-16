@@ -1,7 +1,8 @@
 # CRM NOVA UI — Relevo entre chats
 
 > Dónde va el trabajo y cómo se trabaja. **Léelo al empezar un chat y actualízalo al cerrar cada módulo o antes de cambiar de chat.**
-> Última actualización: 8-dic-2026.
+> Última actualización: 15-dic-2026.
+> 15-dic: instalaciones admite anular (completadas) y eliminar (creadas por error); cancelar da de baja la prealta PPPoE que nunca llegó al router. Nova e instancia Cored (repos `CRM-*-CORED-DIEGO`; el servidor de Cored se actualiza con commits sin historial).
 
 ## Mensaje para abrir el siguiente chat
 
